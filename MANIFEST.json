@@ -1,0 +1,67 @@
+{
+  "pack_id": "electrical-spatial-twin-2026-11-30",
+  "title": "Electrical Spatial Twin Visual Handoff",
+  "date": "2026-11-30",
+  "generator": "Grok Imagine",
+  "theme": "commercial-electrical-estimating-spatial-twin-clash-prefab",
+  "aspect_ratio": "16:9",
+  "image_count": 7,
+  "images": [
+    {
+      "id": "01",
+      "filename": "01-clean-clearance-plenum.jpg",
+      "title": "Clean Clearance",
+      "prompt_theme": "plenum EMT under HVAC cyan laser gap",
+      "state": "good"
+    },
+    {
+      "id": "02",
+      "filename": "02-clash-collision-red-laser.jpg",
+      "title": "Clash Collision",
+      "prompt_theme": "duct vs conduit collision crimson laser HUD space",
+      "state": "clash"
+    },
+    {
+      "id": "03",
+      "filename": "03-estimating-vault-workstations.jpg",
+      "title": "Estimating Vault",
+      "prompt_theme": "dual cube workstations armored links blue WAN fiber",
+      "state": "secure-compute"
+    },
+    {
+      "id": "04",
+      "filename": "04-chaos-desk-blueprints.jpg",
+      "title": "Chaos Desk",
+      "prompt_theme": "overhead estimating desk red pens drifting red streaks",
+      "state": "problem"
+    },
+    {
+      "id": "05",
+      "filename": "05-spatial-twin-layers.jpg",
+      "title": "Spatial Twin",
+      "prompt_theme": "orthographic stacked translucent layers cyan plumb",
+      "state": "twin"
+    },
+    {
+      "id": "06",
+      "filename": "06-verified-vs-contained-hospital.jpg",
+      "title": "Verified vs Contained",
+      "prompt_theme": "hospital corridor emerald verified vs amber containment",
+      "state": "split"
+    },
+    {
+      "id": "07",
+      "filename": "07-prefab-shop-ready.jpg",
+      "title": "Prefab Ready",
+      "prompt_theme": "golden hour prefab shop conduit carts teal lasers",
+      "state": "ready"
+    }
+  ],
+  "laser_palette": {
+    "cyan": "alignment / verification",
+    "crimson": "clash / warning",
+    "emerald": "verified",
+    "amber": "containment / uncertainty",
+    "teal": "shop staging"
+  }
+}
